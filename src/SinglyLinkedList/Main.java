@@ -12,11 +12,13 @@ public class Main {
         slist.addLast("E");
         slist.addLast("F");
 
-
+        System.out.println("------------getFirst------------");
         System.out.println(slist.getFirst());
+        System.out.println("------------getLast------------");
         System.out.println(slist.getLast());
         slist.removeFirst();
         slist.removeLast();
+        System.out.println("------------after removeFirst & removeLast ------------");
         slist.display();
 
     }
