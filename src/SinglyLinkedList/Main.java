@@ -12,7 +12,7 @@ public class Main {
         slist.addLast("E");
         slist.addLast("F");
 
-        System.out.println("------------getFirst------------");
+        System.out.println("------------getFirst-------------");
         System.out.println(slist.getFirst());
         System.out.println("------------getLast------------");
         System.out.println(slist.getLast());
