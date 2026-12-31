@@ -14,7 +14,7 @@ public class Main {
 
         System.out.println("------------getFirst--------------");
         System.out.println(slist.getFirst());
-        System.out.println("------------getLast-------------");
+        System.out.println("------------getLast--------------");
         System.out.println(slist.getLast());
         slist.removeFirst();
         slist.removeLast();
